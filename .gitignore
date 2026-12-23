@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+outputs/runs/*/best_fold*.pt
+outputs/runs/*_smoke/
+submission_konjes/
+konjes_submission/
+scripts/build_konjes_submission.py
+*.docx
+*.zip
+.DS_Store
+
+paper/

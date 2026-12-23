@@ -1,0 +1,4 @@
+seed_tag,exp_name,oof_macro_f1,oof_balanced_acc,oof_overall_acc,oof_mono_f1,oof_poly_f1,oof_mono_poly_gap,oof_ece_uncal,oof_ece_cal,oof_brier_cal,oof_nll_cal,mean_oof_temp
+seed_42,dinov2_lora_la_tau05,0.639866,0.643429,0.813643,0.649034,0.617913,0.031121,0.035813,0.022356,0.282011,0.576104,1.29616
+seed_100,dinov2_lora_la_tau05_seed100,0.627495,0.631893,0.80907,0.641636,0.604566,0.03707,0.054778,0.019585,0.28789,0.581838,1.470874
+seed_2026,dinov2_lora_la_tau05_seed2026,0.633224,0.646916,0.804878,0.621989,0.638068,-0.016079,0.047678,0.030454,0.287574,0.579995,1.381793

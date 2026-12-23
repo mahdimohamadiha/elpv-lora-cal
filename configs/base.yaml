@@ -1,0 +1,16 @@
+seed: 42
+img_size: 224
+num_classes: 4
+num_folds: 5
+splits_csv: "outputs/splits/elpv_5fold.csv"
+output_root: "outputs/runs"
+
+# Training defaults for Kaggle 2x NVIDIA T4 (16GB)
+batch_size_per_gpu: 32   # Effective batch size = 64 on 2x T4
+num_workers: 2
+epochs: 30
+warmup_epochs: 3
+weight_decay: 0.01
+grad_clip: 1.0
+amp_dtype: "float16"     # T4 has no native BF16 tensor cores
+ece_bins: 15

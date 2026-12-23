@@ -1,0 +1,5 @@
+exp_name,method,n_samples,del_auc_5f_mean,del_auc_5f_std,ins_auc_5f_mean,ins_auc_5f_std,margin_5f_mean,margin_5f_std,drop20_5f_mean,drop20_5f_std,pooled_del_auc,pooled_ins_auc,pooled_margin,mono_margin,poly_margin
+dinov2_lora_la_tau05,cls_attn,2624,0.54916,0.025549,0.6553,0.029101,0.10616,0.029766,0.18304,0.016146,0.5491,0.6553,0.1062,0.1279,0.0911
+dinov2_lora_la_tau05,grad_patch,2624,0.62826,0.02885,0.62236,0.031866,-0.00594,0.009403,0.07798,0.025914,0.6283,0.6223,-0.0059,-0.014,-0.0003
+dinov2_lora_la_tau05,grad_attn,2624,0.62826,0.02885,0.62236,0.031866,-0.00594,0.009403,0.07798,0.025914,0.6283,0.6223,-0.0059,-0.014,-0.0003
+dinov2_lora_la_tau05,random,2624,0.62686,0.023856,0.62644,0.023306,-0.00044,0.005102,0.04874,0.013499,0.6269,0.6264,-0.0004,-0.003,0.0014

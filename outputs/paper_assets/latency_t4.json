@@ -1,0 +1,177 @@
+[
+  {
+    "exp_name": "elpv_lora_cal",
+    "batch1": {
+      "model": "vit_small_patch14_reg4_dinov2.lvd142m",
+      "adapt_mode": "lora",
+      "batch_size": 1,
+      "ms_per_image": 13.3159,
+      "images_per_sec": 75.1,
+      "peak_vram_mb": 99.09,
+      "total_params": 22289384,
+      "trainable_params": 230500,
+      "trainable_pct": 1.0341
+    },
+    "batch32": {
+      "model": "vit_small_patch14_reg4_dinov2.lvd142m",
+      "adapt_mode": "lora",
+      "batch_size": 32,
+      "ms_per_image": 1.7701,
+      "images_per_sec": 564.94,
+      "peak_vram_mb": 211.16,
+      "total_params": 22289384,
+      "trainable_params": 230500,
+      "trainable_pct": 1.0341
+    }
+  },
+  {
+    "exp_name": "dinov2_full_ft",
+    "batch1": {
+      "model": "vit_small_patch14_reg4_dinov2.lvd142m",
+      "adapt_mode": "full_ft",
+      "batch_size": 1,
+      "ms_per_image": 8.5038,
+      "images_per_sec": 117.59,
+      "peak_vram_mb": 139.47,
+      "total_params": 22058884,
+      "trainable_params": 22058884,
+      "trainable_pct": 100.0
+    },
+    "batch32": {
+      "model": "vit_small_patch14_reg4_dinov2.lvd142m",
+      "adapt_mode": "full_ft",
+      "batch_size": 32,
+      "ms_per_image": 1.519,
+      "images_per_sec": 658.32,
+      "peak_vram_mb": 253.09,
+      "total_params": 22058884,
+      "trainable_params": 22058884,
+      "trainable_pct": 100.0
+    }
+  },
+  {
+    "exp_name": "resnet50",
+    "batch1": {
+      "model": "resnet50",
+      "adapt_mode": "full_ft",
+      "batch_size": 1,
+      "ms_per_image": 8.5258,
+      "images_per_sec": 117.29,
+      "peak_vram_mb": 150.02,
+      "total_params": 23516228,
+      "trainable_params": 23516228,
+      "trainable_pct": 100.0
+    },
+    "batch32": {
+      "model": "resnet50",
+      "adapt_mode": "full_ft",
+      "batch_size": 32,
+      "ms_per_image": 1.3441,
+      "images_per_sec": 743.98,
+      "peak_vram_mb": 293.96,
+      "total_params": 23516228,
+      "trainable_params": 23516228,
+      "trainable_pct": 100.0
+    }
+  },
+  {
+    "exp_name": "efficientnet_b0",
+    "batch1": {
+      "model": "efficientnet_b0",
+      "adapt_mode": "full_ft",
+      "batch_size": 1,
+      "ms_per_image": 12.8191,
+      "images_per_sec": 78.01,
+      "peak_vram_mb": 33.98,
+      "total_params": 4012672,
+      "trainable_params": 4012672,
+      "trainable_pct": 100.0
+    },
+    "batch32": {
+      "model": "efficientnet_b0",
+      "adapt_mode": "full_ft",
+      "batch_size": 32,
+      "ms_per_image": 0.7919,
+      "images_per_sec": 1262.74,
+      "peak_vram_mb": 228.4,
+      "total_params": 4012672,
+      "trainable_params": 4012672,
+      "trainable_pct": 100.0
+    }
+  },
+  {
+    "exp_name": "convnext_tiny",
+    "batch1": {
+      "model": "convnext_tiny",
+      "adapt_mode": "full_ft",
+      "batch_size": 1,
+      "ms_per_image": 9.3605,
+      "images_per_sec": 106.83,
+      "peak_vram_mb": 177.13,
+      "total_params": 27823204,
+      "trainable_params": 27823204,
+      "trainable_pct": 100.0
+    },
+    "batch32": {
+      "model": "convnext_tiny",
+      "adapt_mode": "full_ft",
+      "batch_size": 32,
+      "ms_per_image": 1.7512,
+      "images_per_sec": 571.04,
+      "peak_vram_mb": 394.04,
+      "total_params": 27823204,
+      "trainable_params": 27823204,
+      "trainable_pct": 100.0
+    }
+  },
+  {
+    "exp_name": "swin_tiny",
+    "batch1": {
+      "model": "swin_tiny_patch4_window7_224",
+      "adapt_mode": "full_ft",
+      "batch_size": 1,
+      "ms_per_image": 14.0636,
+      "images_per_sec": 71.11,
+      "peak_vram_mb": 176.03,
+      "total_params": 27522430,
+      "trainable_params": 27522430,
+      "trainable_pct": 100.0
+    },
+    "batch32": {
+      "model": "swin_tiny_patch4_window7_224",
+      "adapt_mode": "full_ft",
+      "batch_size": 32,
+      "ms_per_image": 2.5842,
+      "images_per_sec": 386.97,
+      "peak_vram_mb": 515.5,
+      "total_params": 27522430,
+      "trainable_params": 27522430,
+      "trainable_pct": 100.0
+    }
+  },
+  {
+    "exp_name": "vit_small_sup",
+    "batch1": {
+      "model": "vit_small_patch16_224",
+      "adapt_mode": "full_ft",
+      "batch_size": 1,
+      "ms_per_image": 8.0541,
+      "images_per_sec": 124.16,
+      "peak_vram_mb": 138.38,
+      "total_params": 21667204,
+      "trainable_params": 21667204,
+      "trainable_pct": 100.0
+    },
+    "batch32": {
+      "model": "vit_small_patch16_224",
+      "adapt_mode": "full_ft",
+      "batch_size": 32,
+      "ms_per_image": 1.1492,
+      "images_per_sec": 870.17,
+      "peak_vram_mb": 229.45,
+      "total_params": 21667204,
+      "trainable_params": 21667204,
+      "trainable_pct": 100.0
+    }
+  }
+]

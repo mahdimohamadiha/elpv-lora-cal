@@ -1,0 +1,101 @@
+# Reference matrix for baselines, ablations, and advisor-revision experiments
+
+baselines:
+  resnet50:
+    model_name: "resnet50"
+    adapt_mode: "full_ft"
+    loss_type: "ce"
+    lr: 3.0e-4
+    dynamic_img_size: false
+  efficientnet_b0:
+    model_name: "efficientnet_b0"
+    adapt_mode: "full_ft"
+    loss_type: "ce"
+    lr: 5.0e-4
+    dynamic_img_size: false
+  convnext_tiny:
+    model_name: "convnext_tiny"
+    adapt_mode: "full_ft"
+    loss_type: "ce"
+    lr: 2.0e-4
+    dynamic_img_size: false
+  swin_tiny:
+    model_name: "swin_tiny_patch4_window7_224"
+    adapt_mode: "full_ft"
+    loss_type: "ce"
+    lr: 1.0e-4
+    dynamic_img_size: false
+  vit_small_sup:
+    model_name: "vit_small_patch16_224"
+    adapt_mode: "full_ft"
+    loss_type: "ce"
+    lr: 1.0e-4
+    dynamic_img_size: false
+
+ablations:
+  dinov2_linear_probe:
+    model_name: "vit_small_patch14_reg4_dinov2.lvd142m"
+    adapt_mode: "linear_probe"
+    loss_type: "ce"
+    lr: 1.0e-3
+    dynamic_img_size: true
+  dinov2_full_ft:
+    model_name: "vit_small_patch14_reg4_dinov2.lvd142m"
+    adapt_mode: "full_ft"
+    loss_type: "ce"
+    lr: 5.0e-5
+    dynamic_img_size: true
+  dinov2_lora_ce:
+    model_name: "vit_small_patch14_reg4_dinov2.lvd142m"
+    adapt_mode: "lora"
+    loss_type: "ce"
+    lr: 5.0e-4
+    dynamic_img_size: true
+  dinov2_lora_la_tau05:
+    model_name: "vit_small_patch14_reg4_dinov2.lvd142m"
+    adapt_mode: "lora"
+    loss_type: "logit_adjusted"
+    tau: 0.5
+    lr: 5.0e-4
+    dynamic_img_size: true
+    calibrate: true
+
+advisor_revisions:
+  # Comment #8: Controlled register-token ablation (0 registers vs. 4 registers)
+  dinov2_noreg_lora_la_tau05:
+    model_name: "vit_small_patch14_dinov2.lvd142m"
+    adapt_mode: "lora"
+    loss_type: "logit_adjusted"
+    tau: 0.5
+    lr: 5.0e-4
+    dynamic_img_size: true
+    calibrate: true
+    seed: 42
+  # Comment #2: Multi-seed stability (Seed 100 and Seed 2026 alongside baseline Seed 42)
+  dinov2_lora_la_tau05_seed100:
+    model_name: "vit_small_patch14_reg4_dinov2.lvd142m"
+    adapt_mode: "lora"
+    loss_type: "logit_adjusted"
+    tau: 0.5
+    lr: 5.0e-4
+    dynamic_img_size: true
+    calibrate: true
+    seed: 100
+  dinov2_lora_la_tau05_seed2026:
+    model_name: "vit_small_patch14_reg4_dinov2.lvd142m"
+    adapt_mode: "lora"
+    loss_type: "logit_adjusted"
+    tau: 0.5
+    lr: 5.0e-4
+    dynamic_img_size: true
+    calibrate: true
+    seed: 2026
+  # Comment #5: Optional learning-rate sensitivity check for Full Fine-Tuning (1e-4 vs. 5e-5)
+  dinov2_full_ft_lr1e4:
+    model_name: "vit_small_patch14_reg4_dinov2.lvd142m"
+    adapt_mode: "full_ft"
+    loss_type: "ce"
+    lr: 1.0e-4
+    dynamic_img_size: true
+    calibrate: true
+    seed: 42

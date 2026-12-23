@@ -1,0 +1,30 @@
+base_config: "configs/base.yaml"
+exp_name: "elpv_lora_cal"
+
+model:
+  name: "vit_small_patch14_reg4_dinov2.lvd142m"
+  pretrained: true
+  dynamic_img_size: true
+  adapt_mode: "lora"     # options: lora, linear_probe, full_ft
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  lora_target_modules: ["qkv", "proj"]
+
+loss:
+  type: "logit_adjusted" # options: ce, logit_adjusted
+  tau: 1.0
+
+optimizer:
+  lr: 5.0e-4
+  min_lr: 1.0e-6
+  weight_decay: 0.01
+
+training:
+  epochs: 30
+  warmup_epochs: 3
+  batch_size_per_gpu: 32
+
+calibration:
+  enabled: true
+  max_iter: 100
